@@ -1042,7 +1042,7 @@ app.get('/api/picks', async (req, res) => {
 // GAMES_AS_OF is the date the slate was pulled. It is rendered on the page: a
 // hardcoded board goes stale between deploys and members are entitled to know
 // how old the numbers are before they act on them.
-const GAMES_AS_OF = '2026-12-12';
+const GAMES_AS_OF = '2026-12-14';
 
 const UPCOMING_GAMES = [
   {
@@ -1205,10 +1205,10 @@ const UPCOMING_GAMES = [
     kickoff: '2026-12-14T20:15:00-05:00',
     away: "Pittsburgh Steelers",
     home: "Jacksonville Jaguars",
-    spread: { open: -3, current: -6.5, home: -112, away: -108 },
+    spread: { open: -3, current: -5.5, home: -113, away: -107 },
     total: { current: 37.5, over: -108, under: -110 },
-    moneyline: { home: -300, away: 248 },
-    split: { moneyHome: 70, ticketsHome: 57 },
+    moneyline: { home: -263, away: 212 },
+    split: { moneyHome: 61, ticketsHome: 58 },
   },
 ];
 
