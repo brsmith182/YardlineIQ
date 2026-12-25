@@ -1042,7 +1042,7 @@ app.get('/api/picks', async (req, res) => {
 // GAMES_AS_OF is the date the slate was pulled. It is rendered on the page: a
 // hardcoded board goes stale between deploys and members are entitled to know
 // how old the numbers are before they act on them.
-const GAMES_AS_OF = '2026-12-24';
+const GAMES_AS_OF = '2026-12-25';
 
 const UPCOMING_GAMES = [
   {
@@ -1062,10 +1062,10 @@ const UPCOMING_GAMES = [
     kickoff: '2026-12-25T13:00:00-05:00',
     away: "Green Bay Packers",
     home: "Chicago Bears",
-    spread: { open: -1.5, current: -3.5, home: -105, away: -114 },
-    total: { current: 48.5, over: -104, under: -111 },
-    moneyline: { home: -180, away: 150 },
-    split: { moneyHome: 65, ticketsHome: 59 },
+    spread: { open: -1.5, current: -3.5, home: -103, away: -116 },
+    total: { current: 47.5, over: -112, under: -111 },
+    moneyline: { home: -185, away: 154 },
+    split: { moneyHome: 51, ticketsHome: 60 },
   },
   {
     id: '2026-w16-buf-at-den',
@@ -1073,10 +1073,10 @@ const UPCOMING_GAMES = [
     kickoff: '2026-12-25T16:30:00-05:00',
     away: "Buffalo Bills",
     home: "Denver Broncos",
-    spread: { open: 1.5, current: 3.5, home: -125, away: 108 },
-    total: { current: 52.5, over: -110, under: -110 },
-    moneyline: { home: 145, away: -176 },
-    split: { moneyHome: 58, ticketsHome: 48 },
+    spread: { open: 1.5, current: 3, home: -107, away: -112 },
+    total: { current: 52.5, over: -116, under: -108 },
+    moneyline: { home: 145, away: -175 },
+    split: { moneyHome: 56, ticketsHome: 47 },
   },
   {
     id: '2026-w16-lar-at-sea',
@@ -1084,10 +1084,10 @@ const UPCOMING_GAMES = [
     kickoff: '2026-12-25T20:15:00-05:00',
     away: "Los Angeles Rams",
     home: "Seattle Seahawks",
-    spread: { open: -1.5, current: -3.5, home: -112, away: -108 },
-    total: { current: 39, over: -108, under: -110 },
-    moneyline: { home: -200, away: 165 },
-    split: { moneyHome: 40, ticketsHome: 52 },
+    spread: { open: -1.5, current: -3.5, home: -110, away: -109 },
+    total: { current: 38.5, over: -111, under: -108 },
+    moneyline: { home: -196, away: 165 },
+    split: { moneyHome: 42, ticketsHome: 52 },
   },
   {
     id: '2026-w16-cin-at-ind',
@@ -1095,10 +1095,10 @@ const UPCOMING_GAMES = [
     kickoff: '2026-12-26T16:30:00-05:00',
     away: "Cincinnati Bengals",
     home: "Indianapolis Colts",
-    spread: { open: 1.5, current: 7.5, home: -108, away: -109 },
-    total: { current: 53.5, over: -116, under: -106 },
-    moneyline: { home: 310, away: -385 },
-    split: { moneyHome: 14, ticketsHome: 18 },
+    spread: { open: 1.5, current: 8, home: -108, away: -110 },
+    total: { current: 53.5, over: -116, under: -107 },
+    moneyline: { home: 325, away: -420 },
+    split: { moneyHome: 12, ticketsHome: 15 },
   },
   {
     id: '2026-w16-wsh-at-min',
@@ -1109,7 +1109,7 @@ const UPCOMING_GAMES = [
     spread: { open: -2.5, current: -7, home: -108, away: -110 },
     total: { current: 42.5, over: -116, under: -110 },
     moneyline: { home: -330, away: 260 },
-    split: { moneyHome: 77, ticketsHome: 73 },
+    split: { moneyHome: 73, ticketsHome: 71 },
   },
   {
     id: '2026-w16-tb-at-atl',
@@ -1120,7 +1120,7 @@ const UPCOMING_GAMES = [
     spread: { open: 1.5, current: 3, home: -115, away: -105 },
     total: { current: 42.5, over: -115, under: -106 },
     moneyline: { home: 130, away: -155 },
-    split: { moneyHome: 38, ticketsHome: 38 },
+    split: { moneyHome: 36, ticketsHome: 38 },
   },
   {
     id: '2026-w16-cle-at-bal',
@@ -1128,10 +1128,10 @@ const UPCOMING_GAMES = [
     kickoff: '2026-12-27T13:00:00-05:00',
     away: "Cleveland Browns",
     home: "Baltimore Ravens",
-    spread: { open: -10, current: -3, home: -112, away: -107 },
-    total: { current: 41.5, over: -105, under: -114 },
-    moneyline: { home: -164, away: 134 },
-    split: { moneyHome: 14, ticketsHome: 15 },
+    spread: { open: -10, current: -3, home: -112, away: -105 },
+    total: { current: 41.5, over: -103, under: -114 },
+    moneyline: { home: -165, away: 136 },
+    split: { moneyHome: 12, ticketsHome: 14 },
   },
   {
     id: '2026-w16-lac-at-mia',
@@ -1140,9 +1140,9 @@ const UPCOMING_GAMES = [
     away: "Los Angeles Chargers",
     home: "Miami Dolphins",
     spread: { open: 7, current: 4.5, home: -113, away: -108 },
-    total: { current: 41.5, over: -111, under: -113 },
+    total: { current: 41.5, over: -111, under: -112 },
     moneyline: { home: 180, away: -220 },
-    split: { moneyHome: 49, ticketsHome: 46 },
+    split: { moneyHome: 50, ticketsHome: 43 },
   },
   {
     id: '2026-w16-ari-at-no',
@@ -1150,10 +1150,10 @@ const UPCOMING_GAMES = [
     kickoff: '2026-12-27T13:00:00-05:00',
     away: "Arizona Cardinals",
     home: "New Orleans Saints",
-    spread: { open: -5.5, current: -6.5, home: -105, away: -112 },
-    total: { current: 44.5, over: -110, under: -110 },
+    spread: { open: -5.5, current: -6.5, home: -108, away: -111 },
+    total: { current: 44.5, over: -112, under: -111 },
     moneyline: { home: -285, away: 230 },
-    split: { moneyHome: 50, ticketsHome: 55 },
+    split: { moneyHome: 52, ticketsHome: 62 },
   },
   {
     id: '2026-w16-ne-at-nyj',
@@ -1162,9 +1162,9 @@ const UPCOMING_GAMES = [
     away: "New England Patriots",
     home: "New York Jets",
     spread: { open: 6.5, current: -2.5, home: -115, away: -108 },
-    total: { current: 41, over: -108, under: -110 },
-    moneyline: { home: -150, away: 124 },
-    split: { moneyHome: 13, ticketsHome: 13 },
+    total: { current: 41, over: -110, under: -110 },
+    moneyline: { home: -150, away: 125 },
+    split: { moneyHome: 11, ticketsHome: 12 },
   },
   {
     id: '2026-w16-car-at-pit',
@@ -1173,9 +1173,9 @@ const UPCOMING_GAMES = [
     away: "Carolina Panthers",
     home: "Pittsburgh Steelers",
     spread: { open: -3.5, current: 3, home: -118, away: -102 },
-    total: { current: 42.5, over: -118, under: -105 },
+    total: { current: 42.5, over: -119, under: -105 },
     moneyline: { home: 130, away: -155 },
-    split: { moneyHome: 32, ticketsHome: 29 },
+    split: { moneyHome: 29, ticketsHome: 29 },
   },
   {
     id: '2026-w16-ten-at-lv',
@@ -1183,10 +1183,10 @@ const UPCOMING_GAMES = [
     kickoff: '2026-12-27T16:05:00-05:00',
     away: "Tennessee Titans",
     home: "Las Vegas Raiders",
-    spread: { open: -1.5, current: -3, home: -105, away: -115 },
+    spread: { open: -1.5, current: -3, home: -104, away: -115 },
     total: { current: 51.5, over: -115, under: -108 },
-    moneyline: { home: -155, away: 129 },
-    split: { moneyHome: 51, ticketsHome: 47 },
+    moneyline: { home: -155, away: 130 },
+    split: { moneyHome: 48, ticketsHome: 47 },
   },
   {
     id: '2026-w16-sf-at-kc',
@@ -1194,10 +1194,10 @@ const UPCOMING_GAMES = [
     kickoff: '2026-12-27T16:25:00-05:00',
     away: "San Francisco 49ers",
     home: "Kansas City Chiefs",
-    spread: { open: -3, current: 3, home: -105, away: -115 },
+    spread: { open: -3, current: 3, home: -105, away: -114 },
     total: { current: 47.5, over: -103, under: -116 },
-    moneyline: { home: 150, away: -180 },
-    split: { moneyHome: 38, ticketsHome: 32 },
+    moneyline: { home: 150, away: -185 },
+    split: { moneyHome: 39, ticketsHome: 32 },
   },
   {
     id: '2026-w16-jac-at-dal',
@@ -1206,9 +1206,9 @@ const UPCOMING_GAMES = [
     away: "Jacksonville Jaguars",
     home: "Dallas Cowboys",
     spread: { open: -3, current: 3.5, home: -106, away: -114 },
-    total: { current: 54.5, over: -116, under: -105 },
+    total: { current: 55, over: -108, under: -110 },
     moneyline: { home: 175, away: -210 },
-    split: { moneyHome: 60, ticketsHome: 46 },
+    split: { moneyHome: 48, ticketsHome: 39 },
   },
   {
     id: '2026-w16-nyg-at-det',
@@ -1219,7 +1219,7 @@ const UPCOMING_GAMES = [
     spread: { open: -4.5, current: -6, home: -110, away: -109 },
     total: { current: 50, over: -110, under: -108 },
     moneyline: { home: -275, away: 222 },
-    split: { moneyHome: 76, ticketsHome: 73 },
+    split: { moneyHome: 78, ticketsHome: 74 },
   },
 ];
 
